@@ -72,3 +72,4 @@ export default defineConfig([
 ])
 ```
 # parte1soft2
+# soft2.v1
